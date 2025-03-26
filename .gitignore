@@ -1,0 +1,25 @@
+# Arduino / PlatformIO build output
+build/
+.build/
+*.bin
+*.elf
+*.hex
+*.map
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Arduino IDE
+*.bak
+.theia/
+
+# Secrets — if you split WiFi creds into a separate header, keep it untracked
+secrets.h
+arduino_secrets.h
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
